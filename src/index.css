@@ -1,0 +1,25 @@
+@import "tailwindcss";
+*{
+    font-style: normal;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    scroll-behavior: smooth;
+    
+}
+.booking,
+.Gallery,
+.Home,
+.Pro{
+    animation:seen .5s linear;
+}
+@keyframes seen{
+    from{
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
