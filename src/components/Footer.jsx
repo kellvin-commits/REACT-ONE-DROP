@@ -31,8 +31,6 @@ const Footer = () => {
             <p className='mb-1.5'>Water Heater Installation</p>
             <p className='mb-1.5'>Emergency Plumbing</p>
             <p className='mb-1.5'>Leak Detection</p>
-            <p className='mb-1.5'>Leak Detection</p>
-            <p className='mb-1.5'>Leak Detection</p>
           </div>
 
         </div>
