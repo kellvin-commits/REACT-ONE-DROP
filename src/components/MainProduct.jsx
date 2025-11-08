@@ -13,7 +13,7 @@ const MainProduct = () => {
                             <img className='w-full h-80 object-contain transition hover:scale-105 rounded-lg shadow-lg' src={data.image} alt={data.name} />
                             <p className='mt-3 font-semibold mb-2 '>{data.name}</p>
                             <span className='font-extrabold text-right'>Ksh {data.price.toFixed(2)}</span>
-                            <a onClick={(e)=>{window.open(`https://wa.me://+254114895068//text="Hey one drop,can I get  ${data.image}, ${data.name}  with the price ksh${data.price}"`),e.preventDefault()}} className=' mt-3 flex gap-1.5 bg-green-400 text-center py-2 px-5 cursor-pointer rounded-lg font-semibold text-sm transition hover:bg-green-300' href="">Order Via Whatsapp <ArrowBigRight className='text-white' /> </a>
+                            <a onClick={(e)=>{window.open(`https://wa.me://+254114895068//text="Hey one drop,can I get  ${data.image}, ${data.name}  with the price ksh${data.price}"`),e.preventDefault()}} className=' mt-3 flex gap-1.5 bg-green-400 text-center py-2 px-5 cursor-pointer rounded-lg font-semibold text-sm transition hover:bg-green-300' href="">Order Via Whatsapp <ArrowBigRight className='text-white' /></a>
 
 
                         </div>
